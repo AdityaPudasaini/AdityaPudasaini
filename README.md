@@ -56,31 +56,6 @@ I'm a computing undergraduate who enjoys turning ideas into working software. My
 
 ---
 
-## 🚀 Featured Projects
-
-| Project | Description | Tech |
-|---|---|---|
-| [**Business-Listing**](https://github.com/AdityaPudasaini/Business-Listing) | Business listing platform for auto services in Nepal, with a one-command Docker install, updater, backups and customer documentation. | `Next.js` `NestJS` `Prisma` `PostgreSQL` `Docker` `Caddy` |
-| [**Network-Intrusion-Traffic-Eda**](https://github.com/AdityaPudasaini/Network-Intrusion-Traffic-Eda) | Exploratory data analysis and statistical profiling of 488k+ network traffic records: feature correlations, packet distributions and hypothesis testing. | `Python` `Jupyter` |
-| [**CryptsEdge**](https://github.com/AdityaPudasaini/CryptsEdge) | A 2D dark fantasy side-scroller with 10 dungeon rooms, normal enemies, mini bosses, a final boss, and melee and ranged combat. | `C++` `SFML` |
-| [**Re-summoned**](https://github.com/AdityaPudasaini/Re-summoned) | A dark fantasy dungeon-crawler where a student is trapped in an endless cycle of reincarnation. Fight through the Demon King's castle and uncover the truth. | `GameMaker Language` |
-| [**The-E-spot**](https://github.com/AdityaPudasaini/The-E-spot) | An online marketplace for buying and selling products with live auctions, cart and real-time bidding. | `Java` |
-| [**Chess-Game**](https://github.com/AdityaPudasaini/Chess-Game) | A remake of the classic board game with standard chess rules and clean object-oriented design. | `C++` |
-
-### 🗂️ More Projects
-
-| Project | Description | Tech |
-|---|---|---|
-| [Text-Based-Dungeon-Crawler](https://github.com/AdityaPudasaini/Text-Based-Dungeon-Crawler) | OOP-based text dungeon crawler with several enemies and a main boss fight. | `C++` |
-| [Gym-Management-System](https://github.com/AdityaPudasaini/Gym-Management-System) | Gym management system covering core requirements plus extra features. | `Java` |
-| [Skin-Care-Product-Sale-System](https://github.com/AdityaPudasaini/Skin-Care-Product-Sale-System) | Console app simulating skincare sales: product listing, stock updates and invoice generation with file-based storage. | `Python` |
-| [Tic-Tac-Toe](https://github.com/AdityaPudasaini/Tic-Tac-Toe) | A replica of the classic game built with core Java concepts. | `Java` |
-| [AARPG-Godot-Learning](https://github.com/AdityaPudasaini/AARPG-Godot-Learning) | Learning Godot while building skills for a 2D action-adventure RPG. | `GDScript` |
-| [Pixel-Art-Practice](https://github.com/AdityaPudasaini/Pixel-Art-Practice) | Pixel art studies and original artwork for game development. | `Pixel Art` |
-| [java](https://github.com/AdityaPudasaini/java) | My Exercism solutions in Java (fork of exercism/java). | `Java` |
-
----
-
 ## 📊 GitHub Stats
 
 <p align="center">

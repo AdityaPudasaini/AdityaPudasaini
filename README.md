@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Aditya Pudasaini 👋</h1>
+<h1 align="center">Hi, I'm Aditya Pudasaini 👋</h1> 
 
 <p align="center">
   <b>Software Developer</b> · Computing Undergraduate (5th Semester)<br/>

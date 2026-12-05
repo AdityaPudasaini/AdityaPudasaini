@@ -3,7 +3,7 @@
 <p align="center">
   <b>Software Developer</b> · Computing Undergraduate (5th Semester)<br/> 
   Building real-world projects and strengthening problem-solving skills.
-</p>
+</p> 
 
 <p align="center">
   <a href="https://github.com/AdityaPudasaini"><img src="https://img.shields.io/badge/GitHub-AdityaPudasaini-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>

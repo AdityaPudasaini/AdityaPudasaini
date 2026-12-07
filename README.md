@@ -10,7 +10,7 @@
   <a href="https://www.linkedin.com/in/aditya-pudasaini-981348376/"><img src="https://img.shields.io/badge/LinkedIn-Aditya%20Pudasaini-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:workingaditya00@gmail.com"><img src="https://img.shields.io/badge/Email-workingaditya00%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
-
+ 
 ---
 
 ## 👨‍💻 About Me
